@@ -1,24 +1,21 @@
-# === Compilação e artefatos de Build ===
-/build/
-/dist/
-/nbbuild/
-/nbdist/
+# === Compilação e Artefatos de Build ===
+build/
+dist/
+nbbuild/
+nbdist/
 *.class
 *.jar
 *.war
 
-# === Configurações Pessoais do NetBeans ===
-/nbproject/private/
+# === Configurações de IDEs ===
+# NetBeans
+nbproject/private/
 
-# === Configurações Pessoais do IntelliJ IDEA ===
-.idea/workspace.xml
-.idea/shelf/
-.idea/tasks.xml
-.idea/usage.statistics.xml
-.idea/dictionaries/
+# IntelliJ IDEA (Ignora a pasta inteira e os arquivos de módulo)
+.idea/
+*.iml
 *.iws
 
-# === Arquivos de SO / Sistema ===
+# === Arquivos de Sistema Operacional ===
 .DS_Store
 Thumbs.db
-
