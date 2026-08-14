@@ -1,0 +1,24 @@
+# === Compilação e artefatos de Build ===
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+*.class
+*.jar
+*.war
+
+# === Configurações Pessoais do NetBeans ===
+/nbproject/private/
+
+# === Configurações Pessoais do IntelliJ IDEA ===
+.idea/workspace.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+*.iws
+
+# === Arquivos de SO / Sistema ===
+.DS_Store
+Thumbs.db
+
